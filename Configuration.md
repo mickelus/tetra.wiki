@@ -1,5 +1,5 @@
 Most content in tetra can be configured by placing json files in the config folder, the following can be configured:
-* **[Modules](Item-module-configration):** Modules make up the modular items, stats, effects and rendering can be changed, existing variants of a module can be removed or new ones can be added.
+* **[Modules](Item-module-configuration):** Modules make up the modular items, stats, effects and rendering can be changed, existing variants of a module can be removed or new ones can be added.
 * **Schemas:** Schemas define how and where a module or an improvement can be added. Tools and materials required for a specific module or improvement can be configured, existing outcomes can be changed or removed and new outcomes or entire schemas can be added.
 * **Replacements:** Tetra only adds a few crafting recipes on its own and instead relies on converting vanilla (or possibly modded) items into modular items the first time a module or improvement is added. Replacements define how a regular items should be turned into modular items.
 * **Geode drops:** The geode drops are still configured using .cfg configuration available in `config/tetra/tetra.cfg`. Items, probability and max count can be configured.
