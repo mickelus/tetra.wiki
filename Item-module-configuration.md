@@ -1,1 +1,1 @@
-See [ModuleData.java](tetra/blob/master/src/main/java/se/mickelus/tetra/module/data/ModuleData.java) for available fields.
+See [ModuleData.java](/mickelus/tetra/blob/master/src/main/java/se/mickelus/tetra/module/data/ModuleData.java) for available fields.
