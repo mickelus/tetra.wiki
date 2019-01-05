@@ -8,6 +8,8 @@ The module configuration files contain arrays of json objects, fields and values
 
 Major module slots can also hold improvements, they are configured in the same way as modules but have a few additional fields (see [ImprovementData.java](/mickelus/tetra/blob/master/src/main/java/se/mickelus/tetra/module/data/ImprovementData.java)) and are located in folders named `improvements`. The name of the improvement configuration file is the same as the module which it's applicable for, with the exception of [blade_enchants.json](/mickelus/tetra/blob/master/src/main/resources/data/tetra/modules/sword/improvements/blade_enchants.json). Improvements defined in blade_enchants.json are valid for all blades.
 
+For information regarding module capabilities see [Capability.java](/mickelus/tetra/blob/master/src/main/java/se/mickelus/tetra/capabilities/Capability.java) and for item effects see [ItemEffect.java](/mickelus/tetra/blob/master/src/main/java/se/mickelus/tetra/module/ItemEffect.java).
+
 The module configuration files only defines which modules exist, schema definitions are then used to define how, in which slots, and under which conditions players can craft a module.
 
 When adding a new module (or a new variation of an existing module e.g. a wheat shortblade) the following assets have to be created/updated:
