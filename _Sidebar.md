@@ -1,6 +1,6 @@
 [1.14 Configuration](1.14-Configuration)  
  ├─ Item modules  
- ├─ Module improvements  
+ ├─ Improvements  
  ├─ Crafting schemas  
  ├─ Item replacements  
  ├─ Enchantments  
