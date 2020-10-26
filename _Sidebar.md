@@ -1,6 +1,6 @@
 [1.16 Configuration](1.16-Configuration)  
  ├─ Actions  
- ├─ Enchantments & Destabilization  
+ ├─ Enchantments/Destabilization  
  ├─ Improvements  
  ├─ Materials  
  ├─ Modules  
