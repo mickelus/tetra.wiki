@@ -1,4 +1,4 @@
-[1.16 Configuration](1.16-Configuration)  
+[1.16 Configuration](1.16/intro)  
  ├─ Actions  
  ├─ Enchantments/Destabilization  
  ├─ Improvements  
