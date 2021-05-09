@@ -9,8 +9,8 @@
  ├─ [Repairs](1.16-repairs)  
  ├─ [Replacements](1.16-replacements)  
  ├─ [Structures](1.16-structures)  
- └─ [Actions](1.16-actions)  
- ├─ [Crafting effects](1.16-crafting_effects)  
+ ├─ [Actions](1.16-actions)  
+ └─ [Crafting effects](1.16-crafting_effects)  
 ***
 [1.12 Configuration](1.12-Configuration)  
  ├─ [Item modules](1-12-Item-module-configuration)  
