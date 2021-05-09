@@ -1,14 +1,14 @@
-[1.16 Configuration](1.16/intro)  
- ├─ Actions  
- ├─ Enchantments/Destabilization  
- ├─ Improvements  
- ├─ Materials  
- ├─ Modules  
- ├─ Replacements  
- ├─ Schematics  
- ├─ Structures  
- ├─ Synergies  
- └─ Tweaks  
+[1.16 Configuration](1.16)  
+ ├─ [Modules](1.16-modules)  
+ ├─ [Schematics](1.16-schematics)  
+ ├─ [Improvements](1.16-improvements)  
+ ├─ [Enchantments & destabilization](1.16-enchantments)  
+ ├─ [Materials](1.16-materials)  
+ ├─ [Synergies](1.16-synergies)  
+ ├─ [Tweaks](1.16-tweaks)  
+ ├─ [Replacements](1.16-replacements)  
+ ├─ [Structures](1.16-structures)  
+ └─ [Actions](1.16-actions)  
 ***
 [1.12 Configuration](1.12-Configuration)  
  ├─ [Item modules](1-12-Item-module-configuration)  
