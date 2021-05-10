@@ -1,18 +1,24 @@
-[1.16 Configuration](1.16)  
- ├─ [Modules](1.16-modules)  
- ├─ [Schematics](1.16-schematics)  
- ├─ [Improvements](1.16-improvements)  
- ├─ [Enchantments & destabilization](1.16-enchantments)  
- ├─ [Materials](1.16-materials)  
- ├─ [Synergies](1.16-synergies)  
- ├─ [Tweaks](1.16-tweaks)  
- ├─ [Repairs](1.16-repairs)  
- ├─ [Replacements](1.16-replacements)  
- ├─ [Structures](1.16-structures)  
- ├─ [Actions](1.16-actions)  
- └─ [Crafting effects](1.16-crafting_effects)  
+[Introduction](Home)  
+
+Resources  
+* [Modules](modules)  
+* [Materials](materials)  
+<!-- * [Schematics](schematics)   -->
+<!-- * [Improvements](improvements)   -->
+<!-- * [Enchantments & destabilization](enchantments)   -->
+<!-- * [Synergies](synergies)   -->
+<!-- * [Tweaks](tweaks)   -->
+<!-- * [Repairs](repairs)   -->
+<!-- * [Replacements](replacements)   -->
+<!-- * [Structures](structures)   -->
+<!-- * [Actions](actions)   -->
+<!-- * [Crafting effects](crafting-effects)   -->
+
+Misc
+* [Item effect list](item-effects)  
+* [Adding custom item effects](custom-item-effects)  
 ***
 [1.12 Configuration](1.12-Configuration)  
- ├─ [Item modules](1-12-Item-module-configuration)  
- ├─ [Crafting schemas](1.12-Schema-configuration)  
- └─ [Geodes](1.12-Geode-configuration)
+ * [Item modules](1-12-Item-module-configuration)  
+ * [Crafting schemas](1.12-Schema-configuration)  
+ * [Geodes](1.12-Geode-configuration)
