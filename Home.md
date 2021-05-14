@@ -1,10 +1,12 @@
+This is a technical wiki intended for mod developers looking to integrate with tetra in some way, or for those making modpacks or datapacks that want to add, change or remove content from tetra. If you are looking for guidance on how to play you should check the advancements ingame.
+
 Work in progress!
 # Getting started
 ## Datapacks
-1. Set up datapack (link)
-2. Enable the console (link)
-3. Turn on tetra development mode
-4. Set up resourcepack (needed in most cases) (link)
+1. Set up a datapack ([guide](https://minecraft.fandom.com/wiki/Tutorials/Installing_a_data_pack))
+2. Enable the output log, allows you to see if there are errors in your datapack ([guide](https://minecrafthopper.net/help/guides/getting-minecraft-game-output-log/))
+3. Turn on tetra development mode in the config (config/tetra.toml, generates if you start minecraft with tetra installed)
+4. Set up resourcepack (needed in most cases) ([guide](https://minecraft.fandom.com/wiki/Tutorials/Creating_a_resource_pack))
 5. Test that both are loaded (/datapacks list && check resource pack screen)
 ## Mod integrations
 Not published on any real maven repo so you'll have to use cursemaven, or build and publish to your local maven cache.
