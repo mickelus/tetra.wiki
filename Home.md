@@ -1,11 +1,10 @@
-
-
-# Getting started
 **Work in progress!**  
 
 This is a technical wiki intended for mod developers looking to integrate with tetra in some way, or for those making modpacks or datapacks that want to add, change or remove content from tetra.  
 
 If you are looking for guidance on how to play you should look at the ingame advancements.
+# Getting started
+
 ## Datapacks
 1. Set up a datapack ([guide](https://minecraft.fandom.com/wiki/Tutorials/Installing_a_data_pack))
 2. Enable the output log, allows you to see if there are errors in your datapack ([guide](https://minecrafthopper.net/help/guides/getting-minecraft-game-output-log/))
