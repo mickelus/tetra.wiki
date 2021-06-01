@@ -1,5 +1,5 @@
 # Item Effects
-Item effects available for use by items. Based the format on tools so effects are defined with an effect level, and optionally with an efficiency. The effects use those in different ways.
+Item effects available for use by items. The format is based on tools so effects are defined with an effect level, and optionally with an efficiency. The effects use those in different ways.
 
 ## Shared effects
 ### `workable`
