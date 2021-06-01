@@ -10,7 +10,7 @@ Resources
 <!-- * [Tweaks](tweaks)   -->
 <!-- * [Repairs](repairs)   -->
 <!-- * [Replacements](replacements)   -->
-<!-- * [Structures](structures)   -->
+* [Structures](structures)  
 <!-- * [Actions](actions)   -->
 <!-- * [Crafting effects](crafting-effects)   -->
 
