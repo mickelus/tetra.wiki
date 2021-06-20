@@ -71,27 +71,50 @@ Module data is placed in the `modules` folder and is typically structured like t
 ```
 
 ## Module data fields
-### **replace** `optional`
+### **replace**
 If set to true this resource will replace others with the same location, rather than them being merged.
-### **slots**
+### **slots** `required`
  An array of slots that this module can go into, has to contain at least one value.
-### **slotSuffixes** `optional`
+### **slotSuffixes**
 Used when modules should have different keys depending on slot (e.g. pickaxe head keys end with "_left" or "_right" so that different textures can be used depending on the slot. If there's more than one slot then this has to have the same number of entries as the slots field.
 ### **type**
  Defines the type of the module, see [Module types](#module-types)
-### **renderLayer** `optional`
+### **renderLayer**
 Defines the layer that this module's textures should render on, possible values: LOWEST, LOWER, LOW, BASE, HIGH, HIGHER, HIGHEST, default: BASE
-### **tweakKey** `optional`
+### **tweakKey**
 Reference to a tweak resource, use if this module should have variants or improvements that should have tweakable stats
-### **improvements** `optional`
+### **improvements**
 An array of references to improvement resources that this module should be able to hold, only applicable for major modules
-### **variants**
+### **variants** `required`
 An array of module variants, a module that can only be crafted in a single way (like a scanner or the stonecutter) would have a single variant. Variants have the following fields:
 
-#### **key**
+#### **key** `required`
 Identifier for the variant, should be unique
-#### **category** `optional`
-The category is used when grouping variants in the holosphere, default: "misc"
+#### **category**
+The category is used when grouping variants in the holosphere
+
+Default value: "misc"
+
+### **durability**
+The durability that the module provides, called item damage in vanilla minecraft. A higher value makes the item last longer before it needs repairs. Swords lose one point of durability when hitting entities and two points when destroying blocks, for tools it's the opposite.
+
+Default value: 0
+
+### **durabilityMultiplier**
+Multiplies the durability of the item.
+
+Default value: 1
+
+### **integrity**
+Integrity is tetras way of balancing items. Some modules provide integrity while some have an integrity cost, if an upgrade would cause the cost to exceed the available integrity the upgrade would not be possible. A negative value represents an integrity cost while positive values cause the module to provide integrity.
+     
+Default value: 0
+
+#### **magicCapacity**
+The magic capacity determines how many enchantments a module can hold before it starts to suffer from destabilization effects. A higher value is better. Only relevant for major modules since those are the only ones that can hold enchantments :)
+
+Default value: 0
+
 #### **attributes**
 A map of attributes, used to add damage, armor, toughness, attack speed or reach/range to an item.
 
@@ -154,10 +177,10 @@ This example would give a 20% chance to stun for 1.5 seconds when attacking with
 
 #### **glyph**
 A map that defines which glyph is used to represent this module in the workbench gui, and how it's to be tinted. Has four fields:
- * **textureX**: `optional` x coordinate within the texture sheet, default: 0
- * **textureY**: `optional` y coordinate within the texture sheet, default: 0
- * **textureLocation**: `optional` a resource location pointing to the texture sheet that the glyph is to be taken from, has to include .png in the end since it's a gui texture :o, default: "tetra:textures/gui/glyphs.png"
- * **tint****: `optional` A hexadecimal string used to tint the glyph, default: ffffff (white/untinted)
+ * **textureX**: x coordinate within the texture sheet, default: 0
+ * **textureY**: y coordinate within the texture sheet, default: 0
+ * **textureLocation**: a resource location pointing to the texture sheet that the glyph is to be taken from, has to include .png in the end since it's a gui texture :o, default: "tetra:textures/gui/glyphs.png"
+ * **tint****: A hexadecimal string used to tint the glyph, default: ffffff (white/untinted)
 
  Some example data reference hardcoded tint values (e.g. "iron_glyph"), those will be removed so use hex values instead.
 
@@ -175,13 +198,12 @@ This example would use the glyph at x:224, y:32 in the texture `"tetra:textures/
 
 #### **models**
 
-#### **magicCapacity**
-Material variant entries are described [here](1.16-materials#variant-entries).
+## Material variants
+It's possible to dynamically add module variants based on material data, how that works is described in more detail on the [materials](1.16-materials#variant-entries) page.
 
 ## Module types
-
-* **tetra:basic_module**: 
-* **tetra:multi_module**: 
-* **tetra:basic_major_module**: 
-* **tetra:multi_major_module**: 
-* **tetra:toolbelt_module**: 
+* **tetra:basic_module**: Used by most minor modules, e.g. sword guards or bow risers
+* **tetra:multi_module**: Used by most major modules, e.g. sword blades or bowstrings
+* **tetra:basic_major_module**: Used for minor modules that can go in multiple slots, no current uses
+* **tetra:multi_major_module**: Used for major modules that can go in multiple slots, e.g. double headed tool heads
+* **tetra:toolbelt_module**: Used for belt attachment modules

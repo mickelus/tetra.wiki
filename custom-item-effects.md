@@ -1,4 +1,4 @@
-# Custom item ffects
+# Custom item effects
 New item effects can be added and used by other mods.
 
 This example would cause any mainhand item with the `hilt/wind_blessing` improvement to give the wielder a 10% chance to avoid incoming attacks

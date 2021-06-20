@@ -17,6 +17,7 @@ Resources
 Misc
 * [Item effect list](item-effects)  
 * [Adding custom item effects](custom-item-effects)  
+* [Item predicates](item-predicates)  
 ***
 [1.12 Configuration](1.12-Configuration)  
  * [Item modules](1-12-Item-module-configuration)  
