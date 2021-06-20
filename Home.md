@@ -3,6 +3,8 @@
 This is a technical wiki intended for mod developers looking to integrate with tetra in some way, or for those making modpacks or datapacks that want to add, change or remove content from tetra.  
 
 If you are looking for guidance on how to play you should look at the ingame advancements.
+
+You need some understanding of [json](https://en.wikipedia.org/wiki/JSON) and [minecraft datapacks](https://minecraft.fandom.com/wiki/Data_Pack) or this will be difficult to understand.
 # Getting started
 
 ## Datapacks
