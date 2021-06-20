@@ -2,10 +2,10 @@
 
 Resources  
 * [Modules](modules)  
+* [Improvements](improvements)  
 * [Schematics](schematics)  
 * [Materials](materials)  
 * [Structures](structures)  
-* [Improvements](improvements)  
 <!-- * [Enchantments & destabilization](enchantments)   -->
 <!-- * [Synergies](synergies)   -->
 <!-- * [Tweaks](tweaks)   -->
