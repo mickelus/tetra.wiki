@@ -70,7 +70,7 @@ Module data is placed in the `modules` folder and is typically structured like t
 }
 ```
 
-## Module data fields
+## Module data format
 ### **replace**
 If set to true this resource will replace others with the same location, rather than them being merged.
 ### **slots** `required`
