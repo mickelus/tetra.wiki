@@ -5,7 +5,7 @@ Resources
 * [Schematics](schematics)  
 * [Materials](materials)  
 * [Structures](structures)  
-<!-- * [Improvements](improvements)   -->
+* [Improvements](improvements)  
 <!-- * [Enchantments & destabilization](enchantments)   -->
 <!-- * [Synergies](synergies)   -->
 <!-- * [Tweaks](tweaks)   -->
