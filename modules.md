@@ -1,5 +1,4 @@
-# Modules
-
+![screenshot of modules in UI](modules.png)
 > **Work in progress**
 
 Modular items have a set of slots which can hold modules. There are major and minor module slots, the item defines which are which. Major modules are denoted by the larger diamond shaped borders, major modules can hold improvements.
