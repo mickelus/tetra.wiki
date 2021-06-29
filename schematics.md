@@ -1,4 +1,5 @@
-# Schematics
+![screenshot of schematics in UI](schematics.png)
+
 Schematics define how modules are crafted, and how existing major modules can be improved.
 
 ## Example data

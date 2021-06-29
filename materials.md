@@ -1,5 +1,5 @@
+![screenshot of material detail UI](materials.png)
 
-# Materials
 Some properties can now be defined per material and then references from modules and schematics.
 
 Material data is organized in folders based on the type of the material (e.g. `wood`, `metal` or `skin`) with one file/resource per material. Modules and

@@ -1,4 +1,5 @@
-# Improvements
+![screenshot of improvements in UI](improvements.png)
+
 Major modules can hold improvements which change the stats of the item. Improvements have a level, and the stats are defined separately for each level of the improvement. Major modules reference the improvement resources that should be available for that module.
 
 ## Example data
