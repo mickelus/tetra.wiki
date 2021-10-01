@@ -4,7 +4,7 @@ This is a technical wiki intended for mod developers looking to integrate with t
 
 If you are looking for guidance on how to play you should look at the ingame advancements.
 
-You need some understanding of [json](https://en.wikipedia.org/wiki/JSON) and [minecraft datapacks](https://minecraft.fandom.com/wiki/Data_Pack) or this will be difficult to understand.
+You need some understanding of [json](https://en.wikipedia.org/wiki/JSON) and [minecraft datapacks](https://minecraft.fandom.com/wiki/Data_Pack) or this will be difficult to follow.
 # Getting started
 
 ## Datapacks
