@@ -8,7 +8,7 @@ You need some understanding of [json](https://en.wikipedia.org/wiki/JSON) and [m
 # Getting started
 
 ## Datapacks
-1. Set up a datapack ([guide](https://minecraft.fandom.com/wiki/Tutorials/Installing_a_data_pack))
+1. Set up a datapack ([guide](https://minecraft.fandom.com/wiki/Tutorials/Creating_a_data_pack))
 2. Enable the output log, allows you to see if there are errors in your datapack ([guide](https://minecrafthopper.net/help/guides/getting-minecraft-game-output-log/))
 3. Turn on tetra development mode in the config (config/tetra.toml, generates if you start minecraft with tetra installed)
 4. Set up resourcepack (needed in most cases) ([guide](https://minecraft.fandom.com/wiki/Tutorials/Creating_a_resource_pack))
