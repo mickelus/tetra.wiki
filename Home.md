@@ -12,13 +12,32 @@ You need some understanding of [json](https://en.wikipedia.org/wiki/JSON) and [m
 2. Enable the output log, allows you to see if there are errors in your datapack ([guide](https://minecrafthopper.net/help/guides/getting-minecraft-game-output-log/))
 3. Turn on tetra development mode in the config (config/tetra.toml, generates if you start minecraft with tetra installed)
 4. Set up resourcepack (needed in most cases) ([guide](https://minecraft.fandom.com/wiki/Tutorials/Creating_a_resource_pack))
-5. Test that both are loaded (/datapacks list && check resource pack screen)
+5. Test that both are loaded (run `/datapacks list` and check resource pack screen)
 ## Mod integrations
-Not published on any real maven repo so you'll have to use cursemaven, or build and publish to your local maven cache.
-1. Add cursemaven (show how)
-2. Add tetra dependency
-3. Add mgui dependency
-4. Add entry in mods.toml with load orderering set to AFTER
+1. Add repository in `build.gradle` (Thanks Jared for hosting the artifacts <3)
+```groovy
+repositories {
+  // ...
+  maven { url = 'https://maven.blamejared.com/' }
+}
+```
+2. Add tetra & mutil as dependencies in `build.gradle`
+```groovy
+dependencies {
+  // ...
+  implementation fg.deobf("se.mickelus.mutil:mutil:1.19-5.1.0")
+  implementation fg.deobf("se.mickelus.tetra:tetra:1.19-5.0.0")
+}
+```
+4. Add entry in `mods.toml`
+```toml
+[[dependencies.example_mod]]
+    modId="tetra"
+    mandatory=true
+    versionRange="[5,]"
+    ordering="AFTER"
+    side="BOTH"
+```
 
 # Overview
 
@@ -42,15 +61,15 @@ Forge also adds the following:
 * `"forge:nametag_distance"`: How far away an entity's nametag can be seen? (I have not tested this either)
 
 ### Tools
-Forge introduces `ToolTypes` which tetra uses to determine which blocks a tool can break, and how fast those blocks are broken. `ToolTypes` are also used to determine which tools are required to craft modules and improvements.
+Minecraft keeps track of what items can be used for with `ToolActions` (used to be ToolTypes, added by forge) which tetra uses to determine which blocks a tool can break, and how fast those blocks are broken. `ToolActions` are also used to determine which tools are required to craft modules and improvements.
 
-Has a level and efficiency for each `ToolType`. The level determines which blocks the tool can break and which modules/improvements it can craft, the efficiency determines how fast it can break blocks (which require the tool).
+Has a level and efficiency for each `ToolAction`. The level determines which blocks the tool can break and which modules/improvements it can craft, the efficiency determines how fast it can break blocks (which require the tool).
 
-Tetra uses `ToolTypes` for some in world block interactions, such as prying open a crate or for fixing a jammed forge hammer. It's possibly to new in world block interactions for other mods.
+Tetra uses `ToolActions` for some in world block interactions, such as prying open a crate or for fixing a jammed forge hammer. It's possibly to new in world block interactions for other mods.
 
-Forge also adds support for some in world block interactions based on `ToolTypes`, such as tilling dirt or stripping a log.
+Minecraft adds support for some in world block interactions based on `ToolActions`, such as tilling dirt or stripping a log.
 
-This system is backed by strings, a tool exists as long as it's referenced somewhere. Mods that want to add custom tools should keep a reference to their tools in the same way as vanilla does it, pack makers can create new tools by requiring them in a schematic and providing them in a module.
+This system is backed by strings, a tool action exists as long as it's referenced somewhere. Mods that want to add custom tools should keep a reference to their tools in the same way as vanilla does it, pack makers can create new tools by requiring them in a schematic and providing them in a module.
 
 ### Item effects
 Tetra introduces Item effects which are used to apply special effects when an item is used, e.g. bleeding, critical strike or intuit.
@@ -59,8 +78,12 @@ Item effects are currently used for right click abilities as well, e.g. bashing 
 
 There's a list of all item effects available [here](item-effects).
 
+### Aspects
+_(introduced in 1.18)_  
+Modules can have `Aspects` similar to `ToolActions` and `ItemEffects`. The `Aspects` are intended to be used to control how the module can be modified, e.g. which improvements or enchantments it accepts.
+
 ### Enchantments
-Modular items can hold enchantments like any other, but they're represented as improvements spread across the modules of the item. Replacing a module with an enchantment would also remove the enchantment from the item. Enchantments from other mods are supported but some resources are required for tetra to know
+Modular items can hold enchantments like any other, the item keeps a separate mapping between slots and enchantments to keep track of magic capacity use and to clear enchantments when modules are removed. Enchantments from other mods that use vanilla `EnchantmentCategories` are supported out of the box, enchantments can otherwise be tagged with the tags listed [here](https://github.com/mickelus/tetra/blob/1.18/src/main/java/se/mickelus/tetra/aspect/TetraEnchantmentHelper.java#L32-L47) to further control which enchantments different types of modules can accept based on their `Aspects`. New `Aspect` to `EnchantmentCategory` mappings can be added programatically with `TetraEnchantmentHelper.registerMapping`.
 
 ## Resources
 Most content in tetra can be changed using datapacks, this works both for standalone datapacks and for other mods looking to integrate with tetra. Resources are often referred to as a **resource**, or as data. Resources exist in a folder structure, the file path for a resource within that structure is often called a **resource location**. 
@@ -77,7 +100,6 @@ The following resources are available:
  * **[Tweaks](tweaks)**: Some modules (like binding bolts) allow the stats of the items to be tweaked in more detail, tweak data defines some rules and which stats that can be tweaked
  * **[Replacements](replacements)**: Most modular items are not crafted in the regular crafting grid, they're converted into modular items by placing and modifying a regular weapon/tool in the workbench. Replacement data defines which items that can be converted into modular items and which modules & improvements that modular item should start off with
  * **[Repairs](repairs)**: Repair data can be used to add additional repair materials for a module variant
- * **[Structures](structures)**: Tetra generates a bunch of ancient ruins in the world, in addition to the vanilla structure .nbt data tetra uses structure .json data to define how those structures can generate in the world
  * **[Actions](actions)**: The workbench allows for actions to be performed on some items (i.e. cracking a geode or repairing a modular item), action data defines simple loot-table based actions and for which items those can be performed
  * **[Crafting effects](crafting-effects)**: Crafting effects allows for additional effects to be apply based on the context when a module or improvement is crafted
 
